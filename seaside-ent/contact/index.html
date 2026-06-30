@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Contact | Seaside Ear Nose & Throat | Brooklyn & Staten Island</title>
+ <meta name="description" content="Contact Seaside ENT — call (917) 992-3873 to schedule an appointment at our Brooklyn or Staten Island office. Arabic and English spoken. Most insurance accepted." />
+ <meta name="robots" content="index, follow" />
+ <link rel="canonical" href="https://www.seasideent.com/contact" />
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+ <style>
+ :root {
+ --ent-bg:#f5faff; --ent-primary:#0069b4; --ent-accent:#1e2d78;
+ --ent-text:#0f1a3d; --ent-muted:#4a5a8a; --ent-surface:#eaf3fb; --ent-border:#c3dff5;
+ --font-display:'Cormorant Garamond',Georgia,serif;
+ --font-body:'Jost',sans-serif; --max-w:1100px;
+ }
+ *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+ html{scroll-behavior:smooth;}
+ body{font-family:var(--font-body);background:var(--ent-bg);color:var(--ent-text);line-height:1.75;overflow-x:hidden;}
+ a{text-decoration:none;color:inherit;}
+ @media(max-width:700px){}
+
+ .page-wrap{padding-top:0;}
+ .page-hero{background:var(--ent-text);padding:clamp(56px,7vw,100px) clamp(24px,5vw,60px);position:relative;overflow:hidden;}
+ .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 50%,rgba(0,105,180,0.1) 0%,transparent 65%);pointer-events:none;}
+ .page-hero-inner{max-width:var(--max-w);margin:0 auto;position:relative;z-index:2;}
+ .page-label{font-size:0.63rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:12px;}
+ .page-title{font-family:var(--font-display);font-size:clamp(2.2rem,4.5vw,4rem);font-weight:300;color:#fff;line-height:1.1;margin-bottom:16px;}
+ .page-title em{font-style:italic;color:var(--ent-primary);}
+ .page-subtitle{font-size:0.95rem;color:rgba(255,255,255,0.55);font-weight:300;max-width:520px;line-height:1.8;}
+
+ .contact-body{max-width:760px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(24px,5vw,60px);display:flex;flex-direction:column;gap:32px;}
+
+ /* LEFT: contact details */
+ .contact-details{display:flex;flex-direction:column;gap:32px;width:100%;}
+ .contact-section-title{font-size:0.63rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:18px;}
+
+ .location-card{background:#fff;border:1px solid var(--ent-border);padding:28px 28px;position:relative;}
+ .location-card::before{content:'';position:absolute;top:0;left:0;bottom:0;width:3px;background:var(--ent-primary);}
+ .location-name{font-family:var(--font-display);font-size:1.4rem;font-weight:400;color:var(--ent-text);margin-bottom:14px;}
+ .location-detail{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px;}
+ .location-detail:last-child{margin-bottom:0;}
+ .location-detail-icon{font-size:1rem;flex-shrink:0;margin-top:2px;}
+ .location-detail-text{font-size:0.86rem;font-weight:300;color:var(--ent-muted);line-height:1.65;}
+ .location-detail-text a{color:var(--ent-accent);transition:color 0.2s;}
+ .location-detail-text a:hover{color:var(--ent-primary);}
+ .location-detail-text strong{font-weight:600;color:var(--ent-text);}
+
+ .phone-block{background:var(--ent-text);padding:32px 28px;text-align:center;width:100%;}
+ .phone-block-label{font-size:0.62rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:8px;}
+ .phone-block-number{display:block;font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:#fff;margin-bottom:6px;transition:color 0.2s;}
+ .phone-block-number:hover{color:var(--ent-primary);}
+ .phone-block-hours{font-size:0.76rem;color:rgba(255,255,255,0.45);font-weight:300;}
+
+ .info-pills{display:flex;flex-wrap:wrap;gap:8px;}
+ .info-pill{font-size:0.68rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;padding:7px 14px;border:1px solid var(--ent-border);border-radius:20px;color:var(--ent-muted);}
+ .info-pill.highlight{background:var(--ent-surface);border-color:var(--ent-primary);color:var(--ent-accent);}
+
+ /* RIGHT: map embeds */
+ .contact-maps{display:flex;flex-direction:column;gap:20px;}
+ .map-wrap{border:1px solid var(--ent-border);}
+ .map-label{background:var(--ent-surface);padding:10px 16px;font-size:0.65rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--ent-accent);border-bottom:1px solid var(--ent-border);}
+
+ /* IMPORTANT NOTE */
+ .hipaa-note{background:var(--ent-surface);border-left:3px solid var(--ent-primary);padding:20px 24px;margin-top:32px;}
+ .hipaa-note p{font-size:0.82rem;font-weight:300;color:var(--ent-muted);line-height:1.75;margin:0;}
+ .hipaa-note p strong{color:var(--ent-accent);font-weight:600;}
+
+ footer{background:var(--ent-text);padding:48px clamp(24px,5vw,60px) 28px;}
+ .footer-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:32px;}
+ .footer-brand-name{font-family:var(--font-display);font-size:1.3rem;color:#fff;margin-bottom:4px;}
+ .footer-brand-tag{font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:10px;}
+ .footer-detail{font-size:0.76rem;font-weight:300;margin-top:4px;color:rgba(255,255,255,0.45);}
+ .footer-detail a{color:rgba(255,255,255,0.52);transition:color 0.2s;}
+ .footer-detail a:hover{color:var(--ent-primary);}
+ .footer-col-title{font-size:0.6rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.26);margin-bottom:10px;}
+ .footer-links-col{display:flex;flex-direction:column;gap:8px;}
+ .footer-links-col a{font-size:0.78rem;color:rgba(255,255,255,0.5);font-weight:300;transition:color 0.2s;}
+ .footer-links-col a:hover{color:var(--ent-primary);}
+ .footer-bottom{max-width:var(--max-w);margin:32px auto 0;padding-top:22px;border-top:1px solid rgba(255,255,255,0.07);font-size:0.68rem;color:rgba(255,255,255,0.35);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+
+ </style>
+</head>
+<body>
+
+
+
+<div class="page-wrap">
+ <div class="page-hero">
+ <div class="page-hero-inner">
+ <p class="page-label">Get in Touch</p>
+ <h1 class="page-title">Contact <em>Seaside ENT</em></h1>
+ <p class="page-subtitle">To schedule an appointment, call our office directly. We see patients at two convenient locations in Brooklyn and Staten Island. Arabic and English spoken.</p>
+ </div>
+ </div>
+
+ <div class="contact-body">
+
+ <!-- LEFT: Details -->
+ <div class="contact-details">
+
+ <div>
+ <p class="contact-section-title">Call to Schedule</p>
+ <div class="phone-block">
+ <p class="phone-block-label">Main Office Line</p>
+ <a href="tel:9179923873" class="phone-block-number">(917) 992-3873</a>
+ <p class="phone-block-hours"></p>
+ </div>
+ </div>
+
+ <div>
+ <p class="contact-section-title">Brooklyn Location</p>
+ <div class="location-card">
+ <p class="location-name">Brooklyn Office</p>
+ <div class="location-detail">
+ <span class="location-detail-icon"></span>
+ <div class="location-detail-text">
+ <strong>6818 3rd Ave</strong><br>Brooklyn, NY 11220<br>
+ <a href="https://maps.google.com/?q=6818+3rd+Ave+Brooklyn+NY+11220" target="_blank" rel="noopener">Get Directions &rarr;</a>
+ </div>
+ </div>
+ <div class="location-detail">
+ <span class="location-detail-icon"></span>
+ <div class="location-detail-text">Mon–Fri 8:00am–4:00pm<br>Saturday 9:00am–3:00pm</div>
+ </div>
+ <div class="location-detail">
+ <span class="location-detail-icon"></span>
+ <div class="location-detail-text">Fax: (718) 759-0999</div>
+ </div>
+ </div>
+ </div>
+
+ <div>
+ <p class="contact-section-title">Staten Island Location</p>
+ <div class="location-card">
+ <p class="location-name">Staten Island Office</p>
+ <div class="location-detail">
+ <span class="location-detail-icon"></span>
+ <div class="location-detail-text">
+ <strong>1191 Forest Ave</strong><br>Staten Island, NY 10310<br>
+ <a href="https://maps.google.com/?q=1191+Forest+Ave+Staten+Island+NY+10310" target="_blank" rel="noopener">Get Directions &rarr;</a>
+ </div>
+ </div>
+ <div class="location-detail">
+ <span class="location-detail-icon"></span>
+ <div class="location-detail-text">Mon–Fri 8:00am–4:00pm<br>Saturday 9:00am–3:00pm</div>
+ </div>
+ <div class="location-detail">
+ <span class="location-detail-icon"></span>
+ <div class="location-detail-text">Fax: (718) 759-0999</div>
+ </div>
+ </div>
+ </div>
+
+ <div>
+ <p class="contact-section-title">Practice Information</p>
+ <div class="info-pills">
+ <span class="info-pill highlight"> Arabic &amp; English</span>
+ <span class="info-pill">Most Insurance Accepted</span>
+ <span class="info-pill">Medicaid Accepted</span>
+ <span class="info-pill">Medicare Accepted</span>
+ <span class="info-pill">Aetna Accepted</span>
+ <span class="info-pill">New Patients Welcome</span>
+ <span class="info-pill">Affiliated: RUMC &amp; Staten Island University Hospital</span>
+ </div>
+ </div>
+
+ <div class="hipaa-note">
+ <p><strong>Please do not send medical information by email or web form.</strong> For medical questions or to discuss your health, please call our office directly at <a href="tel:9179923873" style="color:var(--ent-accent);">(917) 992-3873</a>. All patient communication is handled through our HIPAA-compliant systems.</p>
+ </div>
+
+ </div>
+
+ <!-- RIGHT: Maps -->
+ <div class="contact-maps">
+ <div class="map-wrap">
+ <div class="map-label">Brooklyn — 6818 3rd Ave</div>
+ <iframe
+ class="map-iframe"
+ loading="lazy"
+ allowfullscreen
+ referrerpolicy="no-referrer-when-downgrade"
+ src="https://www.google.com/maps/embed/v1/place?key=AIzaSyD-placeholder&q=6818+3rd+Ave,Brooklyn,NY+11220"
+ title="Seaside ENT Brooklyn location map">
+ </iframe>
+ <a href="https://maps.google.com/?q=6818+3rd+Ave+Brooklyn+NY+11220" target="_blank" rel="noopener" class="map-link">Open in Google Maps &rarr;</a>
+ </div>
+
+ <div class="map-wrap">
+ <div class="map-label">Staten Island — 1191 Forest Ave</div>
+ <iframe
+ class="map-iframe"
+ loading="lazy"
+ allowfullscreen
+ referrerpolicy="no-referrer-when-downgrade"
+ src="https://www.google.com/maps/embed/v1/place?key=AIzaSyD-placeholder&q=1191+Forest+Ave,Staten+Island,NY+10310"
+ title="Seaside ENT Staten Island location map">
+ </iframe>
+ <a href="https://maps.google.com/?q=1191+Forest+Ave+Staten+Island+NY+10310" target="_blank" rel="noopener" class="map-link">Open in Google Maps &rarr;</a>
+ </div>
+ </div>
+
+ </div>
+</div>
+
+<footer role="contentinfo">
+ <div class="footer-inner">
+ <div>
+ <p class="footer-brand-name">Seaside ENT</p>
+ <p class="footer-brand-tag">Ear &middot; Nose &middot; Throat</p>
+ <p class="footer-detail"><a href="tel:9179923873">(917) 992-3873</a> &nbsp;&middot;&nbsp; Fax: (718) 759-0999</p>
+ <p class="footer-detail"></p>
+ <p class="footer-detail" style="margin-top:6px;">نتحدث العربية</p>
+ </div>
+ <div>
+ <p class="footer-col-title">Locations</p>
+ <div class="footer-links-col">
+ <a href="https://maps.google.com/?q=6818+3rd+Ave+Brooklyn+NY+11220" target="_blank" rel="noopener">6818 3rd Ave, Brooklyn, NY 11220</a>
+ <a href="https://maps.google.com/?q=1191+Forest+Ave+Staten+Island+NY+10310" target="_blank" rel="noopener">1191 Forest Ave, Staten Island, NY 10310</a>
+ </div>
+ </div>
+ <div>
+ <p class="footer-col-title">Specialties</p>
+ <div class="footer-links-col">
+ <a href="/pediatric-ent">Pediatric ENT</a>
+ <a href="/ent">General ENT</a>
+ 
+ <a href="/in-office-procedures">In-Office Procedures</a>
+ </div>
+ </div>
+ <div>
+ <p class="footer-col-title">Legal</p>
+ <div class="footer-links-col">
+ <a href="/privacy">Privacy Policy</a>
+ <a href="/hipaa">HIPAA Notice</a>
+ <a href="/accessibility">Accessibility</a>
+ <a href="/about">About Dr. Samarrai</a>
+ </div>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <p>&copy; 2025 Seaside Ear Nose &amp; Throat, PLLC. All rights reserved.</p>
+ <p>6818 3rd Ave Brooklyn NY &nbsp;&middot;&nbsp; 1191 Forest Ave Staten Island NY</p>
+ </div>
+</footer>
+</body>
+</html>

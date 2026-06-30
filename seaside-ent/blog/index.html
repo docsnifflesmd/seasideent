@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Patient Resources & Conditions Library | Seaside ENT Brooklyn</title>
+ <meta name="description" content="Patient education resources from Seaside ENT — Brooklyn and Staten Island. Learn about ear infections, tongue tie, hearing loss, sinusitis, nasal valve collapse, and more from Dr. Ruwaa Samarrai." />
+ <meta name="keywords" content="ENT resources Brooklyn, ear nose throat patient education Brooklyn, pediatric ENT articles Brooklyn, sinusitis Brooklyn, ear infections Brooklyn, tongue tie Brooklyn" />
+ <meta name="robots" content="index, follow" />
+ <link rel="canonical" href="https://www.seasideent.com/blog" />
+ <meta property="og:title" content="Patient Resources & Conditions Library | Seaside ENT Brooklyn" />
+ <meta property="og:description" content="ENT patient education from Dr. Ruwaa Samarrai at Seaside ENT Brooklyn — pediatric ENT, adult ENT, and facial plastics." />
+ <meta property="og:type" content="website" />
+ <meta property="og:url" content="https://www.seasideent.com/blog" />
+
+ <script type="application/ld+json">
+ {
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "name": "Patient Resources & Conditions Library — Seaside ENT",
+ "url": "https://www.seasideent.com/blog",
+ "description": "Patient education articles on ENT conditions from Dr. Ruwaa Samarrai at Seaside ENT, Brooklyn and Staten Island.",
+ "provider": {"@type": "MedicalBusiness", "name": "Seaside Ear Nose & Throat"}
+ }
+ </script>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+ <style>
+ :root {
+ --ent-bg:#f5faff; --ent-primary:#0069b4; --ent-accent:#1e2d78;
+ --ent-text:#0f1a3d; --ent-muted:#4a5a8a; --ent-surface:#eaf3fb; --ent-border:#c3dff5;
+ --ped-accent:#C87AAF; --ped-surface:#FDE8F4; --ped-primary:#E8A4C4;
+ --plas-accent:#9E7B5A; --plas-surface:#EFE5DA; --plas-primary:#C4A882;
+ --font-display:'Cormorant Garamond',Georgia,serif;
+ --font-body:'Jost',sans-serif; --max-w:1100px;
+ }
+ *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+ html{scroll-behavior:smooth;}
+ body{font-family:var(--font-body);background:var(--ent-bg);color:var(--ent-text);line-height:1.75;overflow-x:hidden;}
+ a{text-decoration:none;color:inherit;}
+ @media(max-width:700px){}
+
+ /* HERO */
+ .page-hero{
+ padding-top:0;
+ background:var(--ent-text);
+ padding-bottom:0; position:relative; overflow:hidden;
+ }
+ .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(0,105,180,0.1) 0%,transparent 65%);pointer-events:none;}
+ .page-hero-inner{max-width:var(--max-w);margin:0 auto;padding:clamp(56px,7vw,100px) clamp(24px,5vw,60px) clamp(40px,5vw,72px);position:relative;z-index:2;}
+ .page-eyebrow{font-size:0.65rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:14px;opacity:0;animation:fadeUp 0.7s 0.1s forwards;}
+ .page-title{font-family:var(--font-display);font-size:clamp(2.4rem,5vw,4.4rem);font-weight:300;color:#fff;line-height:1.08;margin-bottom:18px;opacity:0;animation:fadeUp 0.7s 0.25s forwards;}
+ .page-title em{font-style:italic;color:var(--ent-primary);}
+ .page-subtitle{font-size:0.95rem;font-weight:300;color:rgba(255,255,255,0.55);max-width:560px;line-height:1.8;opacity:0;animation:fadeUp 0.7s 0.4s forwards;}
+
+ /* FILTER TABS */
+ .filter-bar{background:var(--ent-text);border-top:1px solid rgba(255,255,255,0.07);padding:0 clamp(24px,5vw,60px);}
+ .filter-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;gap:0;}
+ .filter-btn{
+ font-size:0.68rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
+ padding:16px 24px;background:none;border:none;cursor:pointer;
+ color:rgba(255,255,255,0.4);border-bottom:2px solid transparent;
+ margin-bottom:-1px;transition:all 0.2s;
+ }
+ .filter-btn:hover{color:rgba(255,255,255,0.7);}
+ .filter-btn.active{color:#fff;border-bottom-color:var(--ent-primary);}
+ .filter-btn.active-ped{color:var(--ped-primary);border-bottom-color:var(--ped-primary);}
+ .filter-btn.active-ent{color:var(--ent-primary);border-bottom-color:var(--ent-primary);}
+ .filter-btn.active-plas{color:var(--plas-primary);border-bottom-color:var(--plas-primary);}
+
+ /* GRID */
+ .blog-body{max-width:var(--max-w);margin:0 auto;padding:clamp(48px,6vw,80px) clamp(24px,5vw,60px);}
+ .section-label{font-size:0.63rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:24px;padding-bottom:12px;border-bottom:1px solid var(--ent-border);}
+ .section-label-ped{color:var(--ped-accent);}
+ .section-label-plas{color:var(--plas-accent);}
+
+ .post-section{margin-bottom:64px;}
+ .post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+
+ .post-card{
+ background:#fff;border:1px solid var(--ent-border);
+ padding:28px 26px;position:relative;overflow:hidden;
+ transition:transform 0.25s,box-shadow 0.25s;
+ display:block;
+ }
+ .post-card:hover{transform:translateY(-3px);box-shadow:0 8px 32px rgba(15,26,61,0.08);}
+ .post-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;}
+ .post-card-ped::before{background:linear-gradient(90deg,var(--ped-primary),#A8C8E8);}
+ .post-card-ent::before{background:var(--ent-primary);}
+ .post-card-plas::before{background:var(--plas-primary);}
+
+ .post-card-cat{font-size:0.58rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;margin-bottom:10px;}
+ .post-card-ped .post-card-cat{color:var(--ped-accent);}
+ .post-card-ent .post-card-cat{color:var(--ent-accent);}
+ .post-card-plas .post-card-cat{color:var(--plas-accent);}
+
+ .post-card-title{font-family:var(--font-display);font-size:1.25rem;font-weight:400;color:var(--ent-text);line-height:1.25;margin-bottom:10px;}
+ .post-card-desc{font-size:0.8rem;font-weight:300;color:var(--ent-muted);line-height:1.7;margin-bottom:18px;}
+ .post-card-link{font-size:0.68rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;transition:gap 0.2s;}
+ .post-card:hover .post-card-link{gap:10px;}
+ .post-card-ped .post-card-link{color:var(--ped-accent);}
+ .post-card-ent .post-card-link{color:var(--ent-accent);}
+ .post-card-plas .post-card-link{color:var(--plas-accent);}
+
+ /* FEATURED — Arabic post full width */
+ .post-card-featured{
+ grid-column:1/-1;
+ display:grid;grid-template-columns:1fr 1fr;gap:0;
+ background:var(--ent-text);border:none;
+ }
+ .post-card-featured::before{background:var(--ent-primary);height:4px;}
+ .post-card-featured:hover{box-shadow:0 8px 32px rgba(15,26,61,0.2);}
+ .feat-left{padding:36px 36px;display:flex;flex-direction:column;justify-content:center;}
+ .feat-eyebrow{font-size:0.6rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:10px;}
+ .feat-title{font-family:var(--font-display);font-size:clamp(1.6rem,2.5vw,2.4rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:12px;}
+ .feat-title em{font-style:italic;color:var(--ent-primary);}
+ .feat-desc{font-size:0.86rem;font-weight:300;color:rgba(255,255,255,0.55);line-height:1.8;margin-bottom:20px;}
+ .feat-link{display:inline-flex;align-items:center;gap:8px;font-size:0.7rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ent-primary);transition:gap 0.2s;}
+ .post-card-featured:hover .feat-link{gap:12px;}
+ .feat-right{background:var(--ent-surface);padding:36px;display:flex;flex-direction:column;justify-content:center;gap:12px;}
+ .feat-tag{display:flex;align-items:center;gap:10px;font-size:0.8rem;font-weight:300;color:var(--ent-text);}
+ .feat-tag-dot{width:6px;height:6px;border-radius:50%;background:var(--ent-primary);flex-shrink:0;}
+
+ /* CTA STRIP */
+ .cta-strip{background:var(--ent-surface);border-top:1px solid var(--ent-border);padding:clamp(40px,5vw,64px) clamp(24px,5vw,60px);text-align:center;}
+ .cta-strip-inner{max-width:560px;margin:0 auto;}
+ .cta-eyebrow{font-size:0.63rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:12px;}
+ .cta-title{font-family:var(--font-display);font-size:clamp(1.8rem,3.2vw,2.8rem);font-weight:300;color:var(--ent-text);line-height:1.15;margin-bottom:12px;}
+ .cta-title em{font-style:italic;color:var(--ent-primary);}
+ .cta-sub{font-size:0.88rem;color:var(--ent-muted);font-weight:300;margin-bottom:26px;line-height:1.75;}
+ .btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--ent-primary);color:#fff;padding:14px 28px;font-size:0.74rem;font-weight:500;letter-spacing:0.11em;text-transform:uppercase;border-radius:2px;transition:background 0.25s,transform 0.2s;}
+ .btn-primary:hover{background:var(--ent-accent);transform:translateY(-1px);}
+
+ footer{background:var(--ent-text);padding:48px clamp(24px,5vw,60px) 28px;}
+ .footer-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:32px;}
+ .footer-brand-name{font-family:var(--font-display);font-size:1.3rem;color:#fff;margin-bottom:4px;}
+ .footer-brand-tag{font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--ent-primary);margin-bottom:10px;}
+ .footer-detail{font-size:0.76rem;font-weight:300;margin-top:4px;color:rgba(255,255,255,0.45);}
+ .footer-detail a{color:rgba(255,255,255,0.52);transition:color 0.2s;}
+ .footer-detail a:hover{color:var(--ent-primary);}
+ .footer-col-title{font-size:0.6rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.26);margin-bottom:10px;}
+ .footer-links-col{display:flex;flex-direction:column;gap:8px;}
+ .footer-links-col a{font-size:0.78rem;color:rgba(255,255,255,0.5);font-weight:300;transition:color 0.2s;}
+ .footer-links-col a:hover{color:var(--ent-primary);}
+ .footer-bottom{max-width:var(--max-w);margin:32px auto 0;padding-top:22px;border-top:1px solid rgba(255,255,255,0.07);font-size:0.68rem;color:rgba(255,255,255,0.35);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+
+ @keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:none;}}
+ .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.65s ease,transform 0.65s ease;}
+ .reveal.visible{opacity:1;transform:none;}
+
+ @media(max-width:860px){
+ .post-grid{grid-template-columns:1fr 1fr;}
+ .post-card-featured{grid-template-columns:1fr;}
+ }
+ @media(max-width:560px){
+ .post-grid{grid-template-columns:1fr;}
+ .filter-bar-inner{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+ }
+ </style>
+</head>
+<body>
+
+
+
+<!-- HERO -->
+<div class="page-hero">
+ <div class="page-hero-inner">
+ <p class="page-eyebrow">Patient Education</p>
+ <h1 class="page-title">Conditions &amp; <em>resources</em></h1>
+ <p class="page-subtitle">Patient education from Dr. Ruwaa Samarrai at Seaside ENT — Brooklyn and Staten Island. Learn about the conditions we treat, the procedures we offer, and what to expect.</p>
+ </div>
+ <div class="filter-bar">
+ <div class="filter-bar-inner">
+ <button class="filter-btn active" onclick="filterPosts('all', this)">All Topics</button>
+ <button class="filter-btn" onclick="filterPosts('ped', this)">Pediatric ENT</button>
+ <button class="filter-btn" onclick="filterPosts('ent', this)">General ENT</button>
+ 
+ </div>
+ </div>
+</div>
+
+<!-- POSTS -->
+<div class="blog-body">
+
+ <!-- FEATURED: Arabic -->
+ <div class="post-section" data-cat="all">
+ <div class="post-grid">
+ <a href="/blog/arabic-speaking-ent-brooklyn" class="post-card post-card-featured post-card-ent" data-cat="ent">
+ <div class="feat-left">
+ <p class="feat-eyebrow"> Arabic &amp; English &nbsp;|&nbsp; نتحدث العربية</p>
+ <h2 class="feat-title">Looking for an <em>Arabic-speaking</em><br>ENT in Brooklyn?</h2>
+ <p class="feat-desc">Dr. Samarrai is fluent in Arabic and English — offering comprehensive ENT and pediatric ENT care for Arabic-speaking families across Brooklyn and Staten Island.</p>
+ <span class="feat-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </div>
+ <div class="feat-right">
+ <div class="feat-tag"><span class="feat-tag-dot"></span>Arabic &amp; English spoken</div>
+ <div class="feat-tag"><span class="feat-tag-dot"></span>ENT, Pediatric ENT &amp; Facial Plastics</div>
+ <div class="feat-tag"><span class="feat-tag-dot"></span>Brooklyn &amp; Staten Island</div>
+ <div class="feat-tag"><span class="feat-tag-dot"></span>Most insurance accepted including Medicaid</div>
+ <div class="feat-tag"><span class="feat-tag-dot"></span>طبيبة أذن وأنف وحنجرة في بروكلين</div>
+ </div>
+ </a>
+ </div>
+ </div>
+
+ <!-- PEDIATRIC ENT -->
+ <div class="post-section" id="section-ped">
+ <p class="section-label section-label-ped reveal"> Pediatric ENT</p>
+ <div class="post-grid">
+
+ <a href="/blog/ear-infections-children-brooklyn" class="post-card post-card-ped reveal" data-cat="ped">
+ <p class="post-card-cat">Pediatric ENT</p>
+ <h2 class="post-card-title">Ear Infections in Children: When Do Kids Need Ear Tubes?</h2>
+ <p class="post-card-desc">Recurrent ear infections, fluid behind the eardrum, and TULA — in-office ear tubes without general anesthesia.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ <a href="/blog/tongue-tie-brooklyn" class="post-card post-card-ped reveal" data-cat="ped">
+ <p class="post-card-cat">Pediatric ENT</p>
+ <h2 class="post-card-title">Tongue Tie in Infants &amp; Children: Signs, Symptoms &amp; Treatment</h2>
+ <p class="post-card-desc">In-office frenotomy for infants — how tongue tie affects feeding and speech, and what treatment involves.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ <a href="/blog/hearing-loss-children-brooklyn" class="post-card post-card-ped reveal" data-cat="ped">
+ <p class="post-card-cat">Pediatric ENT</p>
+ <h2 class="post-card-title">Hearing Loss in Children: What Brooklyn Parents Need to Know</h2>
+ <p class="post-card-desc">Your child failed a hearing test — now what? Causes, evaluation, and next steps explained.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ <a href="/blog/nasal-congestion-children-brooklyn" class="post-card post-card-ped reveal" data-cat="ped">
+ <p class="post-card-cat">Pediatric ENT</p>
+ <h2 class="post-card-title">Why Is My Child Always Congested?</h2>
+ <p class="post-card-desc">Enlarged adenoids, allergies, mouth breathing — when congestion is more than a cold.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ <a href="/blog/voice-problems-children-brooklyn" class="post-card post-card-ped reveal" data-cat="ped">
+ <p class="post-card-cat">Pediatric ENT</p>
+ <h2 class="post-card-title">Voice Problems in Children: Causes &amp; When to See an ENT</h2>
+ <p class="post-card-desc">Hoarseness, vocal nodules, laryngomalacia — when a child's voice change deserves evaluation.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ <a href="/blog/sleep-apnea-children-brooklyn" class="post-card post-card-ped reveal" data-cat="ped">
+ <p class="post-card-cat">Pediatric ENT</p>
+ <h2 class="post-card-title">Pediatric Sleep Apnea: Signs, Causes &amp; Treatment</h2>
+ <p class="post-card-desc">Loud snoring, pauses in breathing, and daytime behavioral effects — what parents should know.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ </div>
+ </div>
+
+ <!-- GENERAL ENT -->
+ <div class="post-section" id="section-ent">
+ <p class="section-label reveal"> General ENT</p>
+ <div class="post-grid">
+
+ <a href="/blog/sinusitis-treatment-brooklyn" class="post-card post-card-ent reveal" data-cat="ent">
+ <p class="post-card-cat">General ENT</p>
+ <h2 class="post-card-title">Sinusitis Treatment in Brooklyn: When to See an ENT</h2>
+ <p class="post-card-desc">Chronic sinus infections, pressure, and congestion — causes, treatment options, and when antibiotics aren't enough.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ <a href="/blog/deviated-septum-brooklyn" class="post-card post-card-ent reveal" data-cat="ent">
+ <p class="post-card-cat">General ENT</p>
+ <h2 class="post-card-title">Deviated Septum: Symptoms, Diagnosis &amp; Septoplasty</h2>
+ <p class="post-card-desc">How a deviated septum causes nasal obstruction, and what septoplasty involves — often covered by insurance.</p>
+ <span class="post-card-link">Read More <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 5h8M5.5 2l3.5 3-3.5 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+ </a>
+
+ </div>
+ </div>
+
+</div>
+
+<!-- CTA -->
+<div class="cta-strip">
+ <div class="cta-strip-inner reveal">
+ <p class="cta-eyebrow">Brooklyn &amp; Staten Island</p>
+ <h2 class="cta-title">Have a question? <em>Call us.</em></h2>
+ <p class="cta-sub">Dr. Samarrai sees patients at our Brooklyn and Staten Island offices. Arabic and English spoken. Most insurance accepted.</p>
+ <a href="tel:9179923873" class="btn-primary">
+ Call (917) 992-3873
+ <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ </a>
+ </div>
+</div>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+ <div class="footer-inner">
+ <div>
+ <p class="footer-brand-name">Seaside ENT</p>
+ <p class="footer-brand-tag">Ear &middot; Nose &middot; Throat</p>
+ <p class="footer-detail"><a href="tel:9179923873">(917) 992-3873</a> &nbsp;&middot;&nbsp; Fax: (718) 759-0999</p>
+ <p class="footer-detail"></p>
+ <p class="footer-detail" style="margin-top:6px;">نتحدث العربية</p>
+ </div>
+ <div>
+ <p class="footer-col-title">Locations</p>
+ <div class="footer-links-col">
+ <a href="https://maps.google.com/?q=6818+3rd+Ave+Brooklyn+NY+11220" target="_blank" rel="noopener">6818 3rd Ave, Brooklyn, NY 11220</a>
+ <a href="https://maps.google.com/?q=1191+Forest+Ave+Staten+Island+NY+10310" target="_blank" rel="noopener">1191 Forest Ave, Staten Island, NY 10310</a>
+ </div>
+ </div>
+ <div>
+ <p class="footer-col-title">Topics</p>
+ <div class="footer-links-col">
+ <a href="/blog/ear-infections-children-brooklyn">Ear Infections</a>
+ <a href="/blog/tongue-tie-brooklyn">Tongue Tie</a>
+ <a href="/blog/sinusitis-treatment-brooklyn">Sinusitis</a>
+ 
+ </div>
+ </div>
+ <div>
+ <p class="footer-col-title">Practice</p>
+ <div class="footer-links-col">
+ <a href="/about">About Dr. Samarrai</a>
+ <a href="/in-office-procedures">In-Office Procedures</a>
+ <a href="/insurance">Insurance</a>
+ <a href="/contact">Contact</a>
+ </div>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <p>&copy; 2025 Seaside Ear Nose &amp; Throat, PLLC. All rights reserved.</p>
+ <p>6818 3rd Ave Brooklyn NY &nbsp;&middot;&nbsp; 1191 Forest Ave Staten Island NY</p>
+ </div>
+</footer>
+
+<script>
+ // Scroll reveal
+ const reveals = document.querySelectorAll('.reveal');
+ const observer = new IntersectionObserver((entries) => {
+ entries.forEach((entry, i) => {
+ if (entry.isIntersecting) {
+ setTimeout(() => entry.target.classList.add('visible'), i * 55);
+ observer.unobserve(entry.target);
+ }
+ });
+ }, { threshold: 0.06 });
+ reveals.forEach(el => observer.observe(el));
+
+ // Filter
+ function filterPosts(cat, btn) {
+ // Update button states
+ document.querySelectorAll('.filter-btn').forEach(b => {
+ b.className = 'filter-btn';
+ });
+ if (cat === 'all') btn.classList.add('active');
+ else if (cat === 'ped') btn.classList.add('active-ped');
+ else if (cat === 'ent') btn.classList.add('active-ent');
+ else if (cat === 'plas') btn.classList.add('active-plas');
+
+ // Show/hide cards
+ document.querySelectorAll('.post-card[data-cat]').forEach(card => {
+ if (cat === 'all' || card.dataset.cat === cat) {
+ card.style.display = '';
+ } else {
+ card.style.display = 'none';
+ }
+ });
+
+ // Show/hide section labels
+ document.querySelectorAll('.post-section').forEach(section => {
+ const cards = section.querySelectorAll('.post-card[data-cat]');
+ const visible = Array.from(cards).some(c =>
+ cat === 'all' || c.dataset.cat === cat
+ );
+ section.style.display = visible ? '' : 'none';
+ });
+ }
+</script>
+</body>
+</html>
